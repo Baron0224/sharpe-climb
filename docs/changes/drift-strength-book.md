@@ -17,3 +17,5 @@ Evidence (public backtester, 32 sample paths, candidate against head 314aa82): S
 paired delta +0.42 (SE 0.12), correlation 0.98; mean gross 0.505 and invested share pass the floors; the
 double-cost retest passes with turnover below the head's. The samples are public and in-sample, so this is a
 sanity check, not a proof; the desk's fresh paths decide.
+
+Update: the first checked head was refused on the exposure floor (mean gross 0.4642 against the 0.5 floor on the desk's fresh paths, though the public samples read 0.505). The final book is now scaled up by 1.2 (capped at gross 1) — the same composition at more gross, rather than filling the book with the gross bonus. Public backtester with the scale: Sharpe 7.03 against head 6.70, paired delta +0.33 (SE 0.13), mean gross 0.582, invested share 0.994, double-cost delta_stress +0.51, turnover below the head's.
